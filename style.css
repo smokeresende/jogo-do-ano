@@ -1,0 +1,213 @@
+body {
+    background-color:black;
+    color:#A51E22;
+}
+
+/* formatei o fundo da pagina e com da letra */ 
+
+p {
+    text-align: center;
+    background-color: black;
+}
+
+/*formatação do texto no centro e na cor de fundo */ 
+
+h1 {
+background-color:white;
+color:#A51E22;
+text-align: center; 
+    border-radius: 5px;
+}
+
+/* formatação da cor de fundo cor da letra, texto alinhado e deixa uma borda */ 
+
+h2 {
+    text-align: center;
+    background-color: white;
+    border-radius: 5px;
+    padding: 5px; 
+    width: 500px;
+    
+}
+
+/* formatação do alinhamento do texto, da cor de fundo, borda e tamanho */ 
+
+h4 {
+    text-align: center;
+}
+
+/* so alinhado no centro */ 
+
+a:link{ color: cornflowerblue;}
+a:active{color: #A51E22;}
+a:visited{color: #A51E22;}
+
+/* formatei a cor do link ativo, visitado e ele sem visitar */ 
+
+.container {
+    display: flex;
+    background-color:black;
+}
+
+.container div {
+     background-color: black;
+  margin: 10px;
+  padding: 30px;
+  font-size: 15px;
+}
+
+/* div formatada no display flex, cor de fundo formatada, tamanho do conteiner e da fonte */ 
+
+.aaa {
+display: flex;
+background-color:black;
+justify-content: center;
+}
+
+.aaa div {
+    background-color: white;
+    margin:0px;
+    padding: 40px;
+     border-radius: 15%;
+}
+
+/* div formatada no display flex, cor de fundo formatada, e justificado no centro com borda */ 
+
+.rodondo {
+     width: 400px;
+    height: 160px;
+}
+
+/* formatei a imagem da pagina index */ 
+
+.botão {
+     padding: 15px 10px;
+    background-color:white;
+color:#A51E22;
+    border-radius: 15px;
+}
+
+/* formatação dos botoes da said bar*/ 
+
+ .imagem11 {
+    background-color: #A51E22;
+    width: 150px;
+    height: 150px;
+    border-radius: 5px;
+    padding: 5px; 
+ }
+
+ /* formatação de imagem com borda colorida */ 
+
+ .imagemgra {
+    background-color: #A51E22;
+    width: 300;
+    height: 200;
+     border-radius: 5px;
+     padding: 5px;
+ }
+
+ /* formatação de imagem com borda colorida*/  
+
+ .botão2 {
+    padding: 30px 30px;
+    background-color: white;
+    border-radius: 5px;
+    width: 100px;
+    height: 100px;
+ }
+
+/* botão da compra */ 
+
+ .comprar {
+    display: flex;
+   
+    justify-content: center;
+ }
+
+ .comprar div {
+   
+    margin:30px;
+    padding:30px;
+ }
+
+ /* div de espacmento da compra*/ 
+
+ .fundo-personalizado {
+        background-image: url('fundo.jpg');
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 400px; 
+    }
+
+    /* imagem formatada em clase para agilidade*/ 
+
+.fundo-personalizado2 {
+        background-image: url('aqui.avif');
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 100%; 
+    }
+
+    /*imagem formatada em clase para agilidade */ 
+
+    .imagem12 {
+    background-color: #A51E22;
+    width: 401px;
+    height: 500px;
+    border-radius: 5px;
+    padding: 5px; 
+}
+
+/* clase para formatar a imagem */ 
+
+span{
+    color:gold;
+}
+
+/* fotmatar a com de um texto*/ 
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -250px; 
+    width: 250px;
+    height: 100%;
+    background: black;
+    padding-top: 20px;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.sidebar a {
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.sidebar a:hover {
+    background: #A51E22;
+}
+
+#menuBtn {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+#closeBtn {
+    background: none;
+    border: none;
+    color: #A51E22;
+    font-size: 24px;
+    margin-left: 200px;
+    cursor: pointer;
+}
+
+/* formatação da said bar */ 
